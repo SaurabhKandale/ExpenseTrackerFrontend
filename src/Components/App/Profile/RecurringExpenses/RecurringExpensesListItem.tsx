@@ -1,5 +1,5 @@
 import { FunctionComponent, useState } from "react";
-import { RecurringExpense, Transaction, UserAccount } from "../../../../types";
+import { RecurringExpense, UserAccount } from "../../../../types";
 import { Button, HStack, Text, GridItem, VStack } from "@chakra-ui/react";
 import { ThreeDots } from "react-loader-spinner";
 import {
