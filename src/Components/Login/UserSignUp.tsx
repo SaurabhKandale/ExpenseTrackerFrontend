@@ -134,8 +134,11 @@ const UserSignUp: FunctionComponent = () => {
         birthDate: birthDate,
       });
       setIsLoading(false);
-      // navigate("/login");
-      // console.log(response);
+      showToast({
+        description: "Account created successfully. Please log in.",
+        type: "success",
+      });
+      navigate("/login");
     } catch (err: any) {
       showToast({
         description: err.response?.data?.message || "Something went wrong.",

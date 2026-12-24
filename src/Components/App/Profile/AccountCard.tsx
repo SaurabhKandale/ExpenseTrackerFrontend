@@ -91,10 +91,11 @@ const AccountCard: FunctionComponent<AccountCardProps> = ({
         </Text>
       </GridItem>
       <GridItem
-        alignItems={"flex-start"}
+        display={"flex"}
+        flexDir={"row"}
+        alignItems={"center"}
         justifyContent={"flex-start"}
-        // gap={"12px"}
-        spaceX={"12px"}
+        gap={"12px"}
         pl={["6px", "32px"]}
         colSpan={[7, 1]}
       >
