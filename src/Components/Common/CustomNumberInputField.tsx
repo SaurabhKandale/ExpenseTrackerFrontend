@@ -43,6 +43,14 @@ const CustomNumberInputField: FunctionComponent<
         width="100%"
         borderRadius={"12px!important"}
         border={fieldError ? "1px solid red" : "1px solid #E2E8F0"}
+        value={
+          value !== undefined && !Number.isNaN(value) ? value.toString() : ""
+        }
+        onValueChange={(details: any) => {
+          const parsed =
+            details.value === "" ? undefined : parseFloat(details.value);
+          onChange(parsed);
+        }}
       >
         {
           <NumberInputField
@@ -50,10 +58,7 @@ const CustomNumberInputField: FunctionComponent<
             border={"none"}
             outline={"none"}
             placeholder={placeholder}
-            value={value}
             size={["sm", "md"]}
-            onChange={(e: any) => onChange(parseFloat(e.target.value))}
-            
           />
         }
       </NumberInputRoot>

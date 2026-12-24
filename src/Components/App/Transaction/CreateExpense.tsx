@@ -50,7 +50,7 @@ const CreateNewExpense: FunctionComponent<CreateNewExpenseProps> = ({
     "education",
     "investment",
     "bike and car",
-    "appearels",
+    "apparels",
     "others",
   ];
   const [selectedCategory, setSelectedCategory] = useState<string>(
@@ -259,7 +259,12 @@ const CreateNewExpense: FunctionComponent<CreateNewExpenseProps> = ({
       setIsLoading(false);
       console.log(err);
     } finally {
-      // handleCancel();
+      if (!isEdit) {
+        setPaymentAmount(undefined);
+        setDescription("");
+        setSelectedCategory("");
+        setSelectedAccount("");
+      }
       isEdit && onClose && onClose();
     }
   };

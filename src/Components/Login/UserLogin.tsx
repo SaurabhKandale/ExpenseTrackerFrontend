@@ -61,9 +61,10 @@ const UserLogin: FunctionComponent<UserLoginProps> = ({ isSignUp }) => {
         flexDir={["column", "row"]}
       >
         {!isMobile && (
-          <VStack flex={"1"} height={"100%"}>
+          <VStack flex={"1"} height={"100%"} backgroundColor={"brand.100"}>
             <Image
               src="/loginImage.png"
+              alt="Expense Tracker illustration"
               height={"100%"}
               width={"100%"}
               objectFit={"cover"}

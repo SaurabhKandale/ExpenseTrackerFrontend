@@ -20,7 +20,7 @@ const TabCard: FunctionComponent<TabCardProps> = ({
   return (
     <HStack
       width={"100%"}
-      p={["9px 6px", "24px 32px"]}
+      p={["9px 6px", "20px 20px"]}
       backgroundColor={isActive ? "white" : "brand.200"}
       color={"black"}
       borderRadius={["0", "16px"]}
@@ -28,18 +28,25 @@ const TabCard: FunctionComponent<TabCardProps> = ({
       alignItems={"center"}
       cursor={"pointer"}
       onClick={onClick}
-      gap={["6px", "12px"]}
+      gap={["6px", "10px"]}
       transition={"all 0.3s"}
       border={["none", "1px solid transparent"]}
       borderBottom={['2px solid',"1px solid"]}
       borderColor={[isActive ? "brand.900" : "transparent", isActive ? "brand.900" : "transparent"]}
+      overflow={"hidden"}
       _hover={{
         backgroundColor: isActive ? "white" : "brand.300",
       }}
       flexDir={isMobile ? "column" : "row"}
     >
       {tabIcon}
-      <Text fontSize={["xs", "custom-lg"]} fontWeight={["normal", "semibold"]}>
+      <Text
+        fontSize={["xs", "custom-lg"]}
+        fontWeight={["normal", "semibold"]}
+        whiteSpace={"nowrap"}
+        overflow={"hidden"}
+        textOverflow={"ellipsis"}
+      >
         {tabTitle}
       </Text>
     </HStack>

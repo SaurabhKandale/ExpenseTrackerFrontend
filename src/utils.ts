@@ -2,8 +2,8 @@ export const convertFirstLetterToCapital = (str: string) => {
   return str.charAt(0).toUpperCase() + str.slice(1);
 };
 
-export const formatToRupees = (amount: number) =>
-  `₹ ${amount.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+export const formatToRupees = (amount?: number) =>
+  `₹ ${(amount ?? 0).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 export const mergeDateAndTimeToIST = (
   dateString: string,

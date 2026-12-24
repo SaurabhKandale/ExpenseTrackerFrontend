@@ -41,7 +41,7 @@ const EditTransactionModal: FunctionComponent<EditTransactionModalProps> = ({
     >
       {
         //@ts-ignore
-        <DialogContent>
+        <DialogContent backgroundColor={"white"} opacity={1} overflow={"hidden"}>
           <DialogHeader borderBottom={"0.5px solid black"}>
             <HStack alignItems={"center"} justifyContent={"space-between"}>
               <Text fontSize={["md", "lg"]} fontWeight={"semibold"}>

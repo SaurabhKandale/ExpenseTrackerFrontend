@@ -39,7 +39,7 @@ const CreateRecurringExpense: FunctionComponent<CreateRecurringExpenseProps> = (
     "education",
     "investment",
     "bike and car",
-    "appearels",
+    "apparels",
     "others",
   ];
 
